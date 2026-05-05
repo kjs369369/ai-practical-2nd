@@ -1,0 +1,16 @@
+# Vercel
+.vercel
+
+# Playwright artifacts
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

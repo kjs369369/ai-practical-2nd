@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 실무완성 클래스 2기 · 2일 6시간 온라인 | AICLab · KAEA</title>
+<meta name="description" content="AI를 배우는 게 아니라 AI로 내 일을 끝내는 시간. 2일 6시간 · 결과물 3개 · 자격증 + Anthropic 수료증 — 5/16, 5/30, 6/13 온라인 진행." />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ai-practical-2nd.vercel.app/" />
+<meta property="og:title" content="AI 실무완성 클래스 2기 · 2일 6시간 · 온라인" />
+<meta property="og:description" content="AI를 배우는 게 아닙니다. AI로 내 일을 끝내는 2일. 온라인 · 5/16·5/30·6/13 · 얼리버드 ₩170,000." />
+<meta property="og:image" content="https://ai-practical-2nd.vercel.app/og-image.png" />
+<meta property="og:image:secure_url" content="https://ai-practical-2nd.vercel.app/og-image.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="AI 실무완성 클래스 2기 — 블랙 + 골드 에디토리얼 디자인" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="AICLab · AI 실무완성 클래스" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content="https://ai-practical-2nd.vercel.app/" />
+<meta name="twitter:title" content="AI 실무완성 클래스 2기 · 2일 6시간 · 온라인" />
+<meta name="twitter:description" content="AI로 내 일을 끝내는 2일. 온라인 · 5/16·5/30·6/13 · 얼리버드 ₩170,000." />
+<meta name="twitter:image" content="https://ai-practical-2nd.vercel.app/og-image.png" />
+
+<meta name="theme-color" content="#000000" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css" />
+
+<style>
+  :root {
+    --bg: #000000;
+    --panel: #0E0E10;
+    --panel-2: #131316;
+    --card: #111114;
+    --card-2: #16161A;
+    --hairline: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.10);
+    --border-strong: rgba(255, 255, 255, 0.18);
+
+    --gold: #D4A24C;
+    --gold-2: #E5BC78;
+    --gold-3: #B5874A;
+    --gold-soft: rgba(212, 162, 76, 0.12);
+    --gold-mid: rgba(212, 162, 76, 0.30);
+    --gold-glow: rgba(212, 162, 76, 0.40);
+
+    --text: #FFFFFF;
+    --text-2: #B5B5B5;
+    --text-3: #6A6A6A;
+    --text-4: #3A3A3A;
+
+    --radius-lg: 28px;
+    --radius: 18px;
+    --radius-sm: 12px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Pretendard Variable', Pretendard, 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  .ifont { font-family: 'Inter', sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; }
+
+  ::selection { background: var(--gold); color: #1A1208; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.10); border-radius: 5px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--gold-mid); }
+
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+
+  /* Common atoms */
+  .pill-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px;
+    border: 1px solid var(--gold-mid);
+    border-radius: 999px;
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    background: var(--gold-soft);
+  }
+  .pill-tag.solid {
+    background: transparent;
+    border-color: rgba(255,255,255,0.20);
+    color: var(--text);
+  }
+  .label-eyebrow {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+
+  .btn-pill {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background: #FFFFFF; color: #000000;
+    font-weight: 700; font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: all 0.18s ease;
+    border: 1px solid #FFFFFF;
+  }
+  .btn-pill:hover {
+    background: var(--gold); color: #1A1208;
+    border-color: var(--gold);
+    transform: translateY(-1px);
+  }
+  .btn-ghost {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 26px;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text);
+    font-weight: 600; font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    border: 1px solid var(--border-strong);
+    transition: all 0.18s ease;
+  }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* ---------- Topbar ---------- */
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    background: rgba(0, 0, 0, 0.78);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .topbar-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 28px;
+    max-width: 1240px; margin: 0 auto;
+    gap: 20px;
+  }
+  .topbar .brand-block {
+    display: inline-flex; align-items: center; gap: 14px;
+  }
+  .topbar .version-pill {
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid rgba(212,162,76,0.45);
+    border-radius: 999px;
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.20em;
+  }
+  .topbar .logo {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 16px; font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+  .topbar .logo .gold { color: var(--gold); }
+  .topbar nav {
+    display: flex; gap: 4px;
+    margin-left: auto; margin-right: 20px;
+  }
+  .topbar nav a {
+    padding: 10px 14px;
+    color: var(--text-2);
+    font-family: 'Inter', sans-serif;
+    font-size: 12.5px; font-weight: 500;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    transition: color 0.16s ease;
+  }
+  .topbar nav a:hover { color: var(--gold); }
+  .topbar .apply-pill {
+    padding: 10px 22px;
+    background: #FFFFFF; color: #000;
+    border-radius: 999px;
+    font-weight: 700; font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    transition: all 0.18s ease;
+  }
+  .topbar .apply-pill:hover { background: var(--gold); }
+  @media (max-width: 880px) {
+    .topbar nav { display: none; }
+    .topbar .version-pill { display: none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: 60px 0 80px;
+    position: relative;
+  }
+  .hero-panel {
+    position: relative;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(180deg, var(--panel), #0A0A0C);
+    border: 1px solid var(--hairline);
+    overflow: hidden;
+    padding: 72px 64px;
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 56px;
+    align-items: center;
+    min-height: 480px;
+  }
+  .hero-panel::before {
+    content: ""; position: absolute;
+    width: 700px; height: 700px;
+    top: -180px; right: -200px;
+    background: radial-gradient(circle, rgba(212,162,76,0.18), transparent 60%);
+    pointer-events: none;
+  }
+  .hero-panel::after {
+    content: ""; position: absolute;
+    width: 460px; height: 460px;
+    bottom: -200px; left: -120px;
+    background: radial-gradient(circle, rgba(212,162,76,0.06), transparent 60%);
+    pointer-events: none;
+  }
+  @media (max-width: 980px) {
+    .hero-panel { grid-template-columns: 1fr; gap: 32px; padding: 48px 32px; }
+  }
+
+  .hero-left { position: relative; z-index: 1; }
+  .hero .pill-tag { margin-bottom: 28px; }
+
+  .hero h1 {
+    font-family: 'Pretendard Variable', sans-serif;
+    font-size: clamp(36px, 5.6vw, 72px);
+    font-weight: 900;
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+    color: var(--text);
+    margin-bottom: 28px;
+  }
+  .hero h1 .strike {
+    color: var(--text-3);
+    text-decoration: line-through;
+    text-decoration-color: var(--gold);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+  }
+  .hero h1 .gold {
+    color: var(--gold);
+    border-bottom: 5px solid var(--gold);
+    padding-bottom: 4px;
+  }
+
+  .hero .quote {
+    color: var(--text-2);
+    font-style: italic;
+    font-size: clamp(15px, 1.5vw, 17px);
+    line-height: 1.7;
+    margin-bottom: 36px;
+    border-left: 2px solid var(--gold);
+    padding-left: 18px;
+    max-width: 540px;
+  }
+  .hero .quote .em { color: var(--text); font-style: normal; font-weight: 600; }
+
+  .hero .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  /* Hero right — preview card */
+  .hero-right { position: relative; z-index: 1; }
+  .preview-card {
+    border: 1px solid var(--border);
+    background: linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0.005));
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    backdrop-filter: blur(8px);
+  }
+  .preview-card .head {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 22px;
+    padding-bottom: 16px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .preview-card .head .label {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em;
+  }
+  .preview-card .head .num {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; color: var(--text-3);
+    letter-spacing: 0.10em;
+  }
+  .preview-card .row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .preview-card .row:last-of-type { border-bottom: 0; }
+  .preview-card .row .k {
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .preview-card .row .v {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .preview-card .row .v.gold { color: var(--gold); }
+  .preview-card .foot {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  .preview-card .foot .label {
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+  .preview-card .foot .price {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 28px; font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .preview-card .foot .price .strike {
+    color: var(--text-4);
+    text-decoration: line-through;
+    font-size: 14px;
+    margin-right: 8px;
+    font-weight: 500;
+  }
+
+  /* ---------- 3-step Schedule ---------- */
+  .steps-section { padding: 40px 0 0; }
+  .steps-card {
+    background: var(--panel);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-lg);
+    padding: 44px 56px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    position: relative;
+  }
+  @media (max-width: 880px) {
+    .steps-card { grid-template-columns: 1fr; gap: 32px; padding: 36px 28px; }
+  }
+  .step {
+    display: flex; gap: 18px; align-items: flex-start;
+  }
+  .step .circle {
+    flex-shrink: 0;
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: #1A1208;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px; font-weight: 800;
+  }
+  .step h4 {
+    font-size: 17px; font-weight: 700;
+    letter-spacing: -0.015em;
+    margin-bottom: 6px;
+  }
+  .step h4 .date {
+    display: inline-block;
+    margin-left: 8px;
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px; font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+  .step p {
+    color: var(--text-2);
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+
+  /* ---------- Section ---------- */
+  section { padding: 110px 0; position: relative; }
+
+  .section-head {
+    margin-bottom: 56px;
+    max-width: 880px;
+  }
+  .section-head.center { margin: 0 auto 56px; text-align: center; }
+
+  .section-eyebrow {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .section-title {
+    font-family: 'Pretendard Variable', sans-serif;
+    font-weight: 800;
+    font-size: clamp(30px, 4.4vw, 50px);
+    line-height: 1.10;
+    letter-spacing: -0.025em;
+    margin-bottom: 18px;
+    color: var(--text);
+  }
+  .section-title .gold {
+    color: var(--gold);
+    border-bottom: 4px solid var(--gold);
+    padding-bottom: 2px;
+  }
+  .section-sub { color: var(--text-2); font-size: 16px; font-weight: 400; line-height: 1.75; max-width: 720px; }
+  .section-sub .gold { color: var(--gold); font-weight: 600; }
+
+  /* ---------- Category-style cards (used for personas, outcomes, certs) ---------- */
+  .cat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  @media (max-width: 880px) { .cat-grid { grid-template-columns: 1fr; } }
+
+  .cat-card {
+    position: relative;
+    border: 1px solid var(--hairline);
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 32px 28px 28px;
+    transition: all 0.25s ease;
+    overflow: hidden;
+    display: flex; flex-direction: column; gap: 16px;
+    min-height: 260px;
+  }
+  .cat-card:hover {
+    border-color: var(--gold-mid);
+    transform: translateY(-3px);
+    background: var(--card-2);
+  }
+  .cat-card .icon {
+    width: 36px; height: 36px;
+    color: var(--gold);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px; font-weight: 800;
+    letter-spacing: -0.04em;
+  }
+  .cat-card h3 {
+    font-size: 19px; font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    line-height: 1.25;
+  }
+  .cat-card .body { flex-grow: 1; }
+  .cat-card .body p {
+    font-size: 13.5px;
+    color: var(--text-2);
+    line-height: 1.65;
+  }
+  .cat-card .body ul {
+    list-style: none;
+    margin-top: 6px;
+  }
+  .cat-card .body li {
+    color: var(--text-2);
+    font-size: 13.5px;
+    padding: 4px 0;
+    line-height: 1.6;
+  }
+  .cat-card .foot-link {
+    display: inline-flex; align-items: center; gap: 14px;
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-top: auto;
+    transition: color 0.2s ease;
+  }
+  .cat-card .foot-link::after {
+    content: "";
+    flex-grow: 1;
+    height: 1px;
+    background: var(--border);
+    transition: background 0.2s ease;
+  }
+  .cat-card:hover .foot-link { color: var(--gold); }
+  .cat-card:hover .foot-link::after { background: var(--gold-mid); }
+
+  /* ---------- Compare 1기 vs 2기 ---------- */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  @media (max-width: 720px) { .compare-grid { grid-template-columns: 1fr; } }
+  .compare-card {
+    border: 1px solid var(--hairline);
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+  }
+  .compare-card.new {
+    border-color: var(--gold-mid);
+    background: linear-gradient(180deg, rgba(212,162,76,0.06), var(--card));
+  }
+  .compare-card .stamp {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.16em;
+    margin-bottom: 14px;
+  }
+  .compare-card.old .stamp {
+    border: 1px solid var(--border);
+    color: var(--text-3);
+  }
+  .compare-card.new .stamp {
+    background: var(--gold); color: #1A1208;
+  }
+  .compare-card h3 {
+    font-size: 22px; font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 22px;
+  }
+  .compare-card.old h3 { color: var(--text-3); }
+  .compare-card .row {
+    display: grid;
+    grid-template-columns: 78px 1fr;
+    gap: 16px;
+    padding: 12px 0;
+    font-size: 14px;
+    border-bottom: 1px dashed var(--hairline);
+  }
+  .compare-card .row:last-child { border-bottom: 0; }
+  .compare-card .row .k {
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    align-self: center;
+  }
+  .compare-card .row .v { color: var(--text-2); }
+  .compare-card.new .row .v { color: var(--text); }
+
+  /* ---------- Curriculum Day cards ---------- */
+  .day-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  @media (max-width: 880px) { .day-grid { grid-template-columns: 1fr; } }
+
+  .day-card {
+    border: 1px solid var(--hairline);
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+  }
+  .day-card .day-tag {
+    display: inline-block;
+    padding: 4px 11px;
+    border: 1px solid var(--gold-mid);
+    border-radius: 999px;
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.16em;
+    margin-bottom: 12px;
+  }
+  .day-card h3 {
+    font-size: 24px; font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 22px;
+  }
+  .day-card .blk {
+    padding: 18px 18px;
+    background: rgba(255,255,255,0.02);
+    border-left: 2px solid var(--gold);
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 12px;
+  }
+  .day-card .blk:last-child { margin-bottom: 0; }
+  .day-card .blk .t {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.10em;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .day-card .blk .h {
+    font-size: 16px; font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    line-height: 1.35;
+  }
+  .day-card .blk .d {
+    font-size: 13px;
+    color: var(--text-2);
+    line-height: 1.6;
+  }
+  .day-card .blk .out {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.10em;
+  }
+
+  /* ---------- Pricing ---------- */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  @media (max-width: 720px) { .pricing-grid { grid-template-columns: 1fr; } }
+
+  .price-card {
+    position: relative;
+    padding: 40px 36px;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .price-card.featured {
+    border-color: var(--gold-mid);
+    background: linear-gradient(180deg, rgba(212,162,76,0.08), var(--card));
+  }
+  .price-card.featured::before {
+    content: "EARLY BIRD";
+    position: absolute;
+    top: 0; right: 24px;
+    padding: 6px 14px;
+    background: var(--gold); color: #1A1208;
+    border-radius: 0 0 12px 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 800;
+    letter-spacing: 0.18em;
+  }
+  .price-card .tier {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.20em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .price-card .tier-desc {
+    color: var(--text-2);
+    font-size: 13px;
+    margin-bottom: 30px;
+  }
+  .price-card .price-row {
+    display: flex; align-items: baseline; gap: 12px;
+    margin-bottom: 8px;
+  }
+  .price-card .strike {
+    color: var(--text-4);
+    text-decoration: line-through;
+    font-size: 17px;
+    font-family: 'Inter', sans-serif;
+  }
+  .price-card .now {
+    font-family: 'Inter', sans-serif;
+    font-size: 48px; font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1;
+    color: var(--text);
+  }
+  .price-card.featured .now { color: var(--gold); }
+  .price-card .now .currency {
+    font-size: 22px;
+    font-weight: 700;
+    color: inherit;
+    opacity: 0.85;
+    margin-right: 4px;
+  }
+  .price-card .save {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 12px;
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-mid);
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.12em;
+    border-radius: 999px;
+  }
+  .price-card .note {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px dashed var(--hairline);
+    font-size: 13px; color: var(--text-2);
+    line-height: 1.7;
+  }
+
+  .bank-block {
+    margin-top: 32px;
+    padding: 24px 32px;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 32px;
+    align-items: center;
+  }
+  @media (max-width: 720px) { .bank-block { grid-template-columns: 1fr; gap: 16px; } }
+  .bank-block .label {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .bank-block .label-sub {
+    color: var(--text-3);
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .bank-block .info {
+    display: flex; gap: 24px; align-items: center; flex-wrap: wrap;
+  }
+  .bank-block .info .row {
+    display: flex; gap: 10px; align-items: baseline;
+  }
+  .bank-block .info .k {
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .bank-block .info .v {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 15px;
+    user-select: all;
+    font-family: 'Inter', sans-serif;
+  }
+  .bank-block .info .v.acct { color: var(--gold); letter-spacing: 0.04em; }
+
+  /* ---------- Benefits ---------- */
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  @media (max-width: 720px) { .benefits-grid { grid-template-columns: 1fr; } }
+  .benefit-item {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 18px;
+    padding: 22px 24px;
+    border: 1px solid var(--hairline);
+    background: var(--card);
+    border-radius: var(--radius-sm);
+    transition: all 0.18s ease;
+    align-items: flex-start;
+  }
+  .benefit-item:hover {
+    border-color: var(--gold-mid);
+    background: var(--card-2);
+  }
+  .benefit-item .num {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.10em;
+    border: 1px solid var(--gold-mid);
+    width: 36px; height: 36px;
+    display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 50%;
+  }
+  .benefit-item h4 {
+    font-size: 15px; font-weight: 700;
+    margin-bottom: 4px;
+    line-height: 1.35;
+  }
+  .benefit-item p {
+    font-size: 13px; color: var(--text-2);
+    line-height: 1.6;
+  }
+
+  /* ---------- Apply CTA ---------- */
+  .apply-section {
+    padding: 100px 0 110px;
+  }
+  .apply-card {
+    position: relative;
+    padding: 80px 56px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(180deg, var(--panel), #060608);
+    border: 1px solid var(--gold-mid);
+    text-align: center;
+    overflow: hidden;
+  }
+  .apply-card::before {
+    content: ""; position: absolute;
+    width: 600px; height: 600px;
+    top: -300px; left: 50%; transform: translateX(-50%);
+    background: radial-gradient(circle, rgba(212,162,76,0.18), transparent 60%);
+    pointer-events: none;
+  }
+  .apply-card > * { position: relative; }
+  .apply-card .label-eyebrow { margin-bottom: 18px; display: inline-block; }
+  .apply-card h2 {
+    font-size: clamp(28px, 4.2vw, 46px);
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .apply-card h2 .gold { color: var(--gold); }
+  .apply-card .lede {
+    color: var(--text-2);
+    font-size: 16px;
+    margin-bottom: 38px;
+    max-width: 600px; margin-left: auto; margin-right: auto;
+  }
+  .apply-card .cta-row {
+    display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+  }
+  .apply-card .btn-pill {
+    padding: 16px 32px;
+    font-size: 15px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    padding: 80px 0 56px;
+    border-top: 1px solid var(--hairline);
+    background: #050507;
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+  }
+  @media (max-width: 880px) { .foot-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+  .foot-mark {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  .foot-mark .gold { color: var(--gold); }
+  .foot-mark + p {
+    margin-top: 14px;
+    color: var(--text-2);
+    font-size: 14px;
+    max-width: 380px;
+    line-height: 1.7;
+  }
+
+  .foot-col h5 {
+    color: var(--gold);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.20em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .foot-col .row {
+    padding: 6px 0;
+    font-size: 13.5px;
+  }
+  .foot-col .row .k {
+    color: var(--text-3);
+    display: inline-block;
+    width: 64px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+  }
+  .foot-col .row .v { color: var(--text); }
+  .foot-col .row a { color: var(--text); transition: color 0.18s ease; }
+  .foot-col .row a:hover { color: var(--gold); }
+
+  .foot-bottom {
+    padding-top: 28px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    color: var(--text-3);
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Reveal ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-block">
+      <span class="version-pill">COHORT 002</span>
+      <a href="#top" class="logo">AI 실무완성 <span class="gold">클래스</span></a>
+    </div>
+    <nav>
+      <a href="#schedule">SCHEDULE</a>
+      <a href="#pricing">PRICING</a>
+      <a href="#who">WHO</a>
+      <a href="#curri">CURRICULUM</a>
+      <a href="#benefits">BENEFITS</a>
+    </nav>
+    <a class="apply-pill" href="#apply">신청하기</a>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-panel">
+      <div class="hero-left">
+        <span class="pill-tag">EDUCATIONAL · PRACTICAL · ONLINE</span>
+        <h1>
+          <span class="strike">AI를 배우는</span> 시간이 아닙니다.<br />
+          AI로 <span class="gold">내 일을 끝내는</span> 시간입니다.
+        </h1>
+        <p class="quote">
+          "도구는 누구나 배웁니다. <span class="em">결과는 당신만 만듭니다.</span>"<br />
+          2일 6시간 — 결과물 3개를 노트북에 담아 마무리합니다.
+        </p>
+        <div class="cta-row">
+          <a class="btn-pill" href="#apply">얼리버드 신청하기 →</a>
+          <a class="btn-ghost" href="#pricing">View Pricing</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="preview-card">
+          <div class="head">
+            <span class="label">PROGRAM AT A GLANCE</span>
+            <span class="num">#002</span>
+          </div>
+          <div class="row">
+            <span class="k">Format</span>
+            <span class="v">2 Days · 6 Hours</span>
+          </div>
+          <div class="row">
+            <span class="k">Mode</span>
+            <span class="v gold">Online</span>
+          </div>
+          <div class="row">
+            <span class="k">Sessions</span>
+            <span class="v">5/16 · 5/30 · 6/13</span>
+          </div>
+          <div class="row">
+            <span class="k">Take-home</span>
+            <span class="v">결과물 3개</span>
+          </div>
+          <div class="row">
+            <span class="k">Cert.</span>
+            <span class="v">자격증 + Anthropic</span>
+          </div>
+          <div class="foot">
+            <span class="label">Early Bird</span>
+            <span class="price"><span class="strike">₩300,000</span>₩170,000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Schedule (3-step style) -->
+<section class="steps-section" id="schedule">
+  <div class="wrap">
+    <div class="steps-card reveal">
+      <div class="step">
+        <div class="circle">1</div>
+        <div>
+          <h4>1차 · A반 <span class="date">5/16 SAT 15:00</span></h4>
+          <p>환경 셋업 + 자동화 — 클로드 웹/스킬·아티팩트, 클로드 데스크탑 + Cowork. 두 반 중 일정에 맞춰 택일.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="circle">2</div>
+        <div>
+          <h4>1차 · B반 <span class="date">5/30 SAT 15:00</span></h4>
+          <p>A반과 동일 커리큘럼. A반 일정이 어려운 분들을 위한 두 번째 1차 세션.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="circle">3</div>
+        <div>
+          <h4>2차 · A+B 통합 <span class="date">6/13 SAT 15:00</span></h4>
+          <p>바이브코딩으로 미니앱 2개 제작 + 본인 업무 적용. 두 반이 합반으로 진행.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Who is this for -->
+<section id="who">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 01 · WHO IS THIS FOR</div>
+      <h2 class="section-title">"내 일"을 끝내고 싶은 <span class="gold">당신을 위해</span></h2>
+      <p class="section-sub">강사든 사업자든 직장인이든 — 일은 다르지만 본질은 같습니다. 클래스 시작 전에 "내가 끝내고 싶은 일" 한 줄을 가지고 오세요. 그 자리에서 강사가 도구를 매칭해 함께 만듭니다.</p>
+    </div>
+
+    <div class="cat-grid">
+      <div class="cat-card reveal">
+        <div class="icon">▢</div>
+        <h3>강사 · 교육자</h3>
+        <div class="body">
+          <ul>
+            <li>강의 자료실 / 학습자 안내 페이지</li>
+            <li>슬라이드 자동 생성 · 디자인</li>
+            <li>반복 안내 메일 · 알림 자동화</li>
+            <li>강의 기획 · 워크북 · 시험지</li>
+          </ul>
+        </div>
+        <span class="foot-link">강의 운영 시간 절반으로</span>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="icon">◇</div>
+        <h3>1인 사업자 · 프리랜서</h3>
+        <div class="body">
+          <ul>
+            <li>랜딩 / 포트폴리오 / 자료 페이지</li>
+            <li>견적서 · 제안서 자동 생성</li>
+            <li>고객 응대 템플릿 · FAQ 시스템</li>
+            <li>SNS 콘텐츠 · 카피 자동화</li>
+          </ul>
+        </div>
+        <span class="foot-link">외주 비용 없이 직접 만들기</span>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="icon">▤</div>
+        <h3>직장인 · 실무자</h3>
+        <div class="body">
+          <ul>
+            <li>보고서 · 회의록 자동 정리</li>
+            <li>데이터 분석 · 대시보드 미니앱</li>
+            <li>이메일 · 문서 템플릿화</li>
+            <li>사내 교육 자료 · 가이드</li>
+          </ul>
+        </div>
+        <span class="foot-link">정시 퇴근에 한 발짝 더</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 1기 vs 2기 -->
+<section id="diff">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 02 · WHAT'S NEW</div>
+      <h2 class="section-title">1기와 <span class="gold">무엇이 다른가</span></h2>
+      <p class="section-sub">1기 수강생들이 가장 많이 한 말 — "안티그래비티 어려워요." 그래서 2기는 정반대로 갑니다. 데스크탑 환경의 클로드 한 우물로, 결과물은 손에 쥐고 가게.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-card old reveal">
+        <span class="stamp">PREV · 1기</span>
+        <h3>"AI 도구를 배우는 강의"</h3>
+        <div class="row"><span class="k">중심</span><span class="v">노트북LM · 클로드 스킬 · 안티그래비티</span></div>
+        <div class="row"><span class="k">방식</span><span class="v">도구별 기능 학습</span></div>
+        <div class="row"><span class="k">결과물</span><span class="v">기능 익힘 (적용은 숙제)</span></div>
+        <div class="row"><span class="k">난이도</span><span class="v">도구 가짓수가 많아 부담</span></div>
+      </div>
+
+      <div class="compare-card new reveal">
+        <span class="stamp">NEW · 2기</span>
+        <h3>"AI로 내 일을 끝내는 워크숍"</h3>
+        <div class="row"><span class="k">중심</span><span class="v">목적 (당신의 To-Do)</span></div>
+        <div class="row"><span class="k">방식</span><span class="v">목적 → 도구 매칭 (클로드 한 우물)</span></div>
+        <div class="row"><span class="k">결과물</span><span class="v">미니앱 2개 + 스킬 — 노트북에 담아 귀가</span></div>
+        <div class="row"><span class="k">환경</span><span class="v">데스크탑 앱으로 한층 쉬워짐</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Outcomes -->
+<section id="outcomes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 03 · TAKE-HOME</div>
+      <h2 class="section-title">2일 안에 손에 쥐는 <span class="gold">결과물 3가지</span></h2>
+      <p class="section-sub">"강의 잘 들었습니다"로 끝나지 않습니다. 클래스가 끝나는 그 순간, 당신의 노트북에는 다음이 담겨 있습니다.</p>
+    </div>
+
+    <div class="cat-grid">
+      <div class="cat-card reveal">
+        <div class="icon">01</div>
+        <h3>본인 업무용 클로드 스킬</h3>
+        <div class="body">
+          <p>매일 반복하던 작업 한 가지를 클로드한테 맡기는 자동화 스킬. 한 번 만들면 평생 재사용.</p>
+        </div>
+        <span class="foot-link">Output ─ 01</span>
+      </div>
+      <div class="cat-card reveal">
+        <div class="icon">02</div>
+        <h3>미니앱 ① 랜딩 / 자료실</h3>
+        <div class="body">
+          <p>본인 비즈니스·강의·프로젝트를 위한 페이지를 바이브코딩으로 직접 제작. 그날 바로 배포.</p>
+        </div>
+        <span class="foot-link">Output ─ 02</span>
+      </div>
+      <div class="cat-card reveal">
+        <div class="icon">03</div>
+        <h3>미니앱 ② 업무 시스템</h3>
+        <div class="body">
+          <p>본인 업무에 꼭 맞춘 도구 한 개. 견적서·대시보드·콘텐츠 시스템 — 무엇이든.</p>
+        </div>
+        <span class="foot-link">Output ─ 03</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Curriculum -->
+<section id="curri">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 04 · CURRICULUM</div>
+      <h2 class="section-title">하루의 <span class="gold">흐름</span></h2>
+      <p class="section-sub">총 6시간을 <span class="gold">2일</span>에 나눠 진행합니다. 각 블록 헤딩은 도구가 아니라 <span class="gold">"이 시간이 끝나면 무엇이 남는가"</span>입니다.</p>
+    </div>
+
+    <div class="day-grid">
+      <div class="day-card reveal">
+        <span class="day-tag">DAY 01 · 1차 (3H)</span>
+        <h3>환경 셋업 + 자동화</h3>
+        <div class="blk">
+          <div class="t">Block 01 · 90min</div>
+          <div class="h">① 내 반복 업무, 클로드한테 시키기</div>
+          <div class="d">클로드 웹 · 스킬 · 아티팩트로 워밍업. 1기에서 어려워했던 부분을 데스크탑 환경에서 쉽게 다시.</div>
+          <span class="out">→ 스킬</span>
+        </div>
+        <div class="blk">
+          <div class="t">Block 02 · 90min</div>
+          <div class="h">② 회의·협업 자료, 한 번에 정리</div>
+          <div class="d">클로드 데스크탑 + Cowork로 협업 워크스페이스 첫 구축. 팀 단위로 공유 가능한 환경 셋업.</div>
+          <span class="out">→ Cowork</span>
+        </div>
+      </div>
+
+      <div class="day-card reveal">
+        <span class="day-tag">DAY 02 · 2차 (3H)</span>
+        <h3>바이브코딩 — 미니앱 2개</h3>
+        <div class="blk">
+          <div class="t">Block 03 · 90min</div>
+          <div class="h">③ 내 비즈니스용 페이지·자료실 만들기</div>
+          <div class="d">클로드 코드(바이브코딩) — 랜딩페이지·자료실·포트폴리오 중 본인 목적에 맞는 형태로 첫 미니앱 완성. 그날 Vercel 배포까지.</div>
+          <span class="out">→ 미니앱 ①</span>
+        </div>
+        <div class="blk">
+          <div class="t">Block 04 · 90min</div>
+          <div class="h">④ 내 업무에 꼭 맞춘 미니 시스템</div>
+          <div class="d">두 번째 미니앱. 견적서 / 대시보드 / 콘텐츠 시스템 / 자동화 도구 — 본인 To-Do 1순위 끝내기.</div>
+          <span class="out">→ 미니앱 ②</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 05 · PRICING</div>
+      <h2 class="section-title">수강료 — <span class="gold">얼리버드 진행중</span></h2>
+      <p class="section-sub">현금 결제 / 카드 결제 동일 가격. 1기 수강생은 절반 가격으로 재수강 가능.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card featured reveal">
+        <div class="tier">First-time / 신규 수강</div>
+        <div class="tier-desc">2일 6시간 본강 + 2주 실행 Q&A 채팅방</div>
+        <div class="price-row">
+          <span class="strike">₩300,000</span>
+        </div>
+        <div class="price-row">
+          <span class="now"><span class="currency">₩</span>170,000</span>
+        </div>
+        <span class="save">— ₩130,000 (43% OFF)</span>
+        <p class="note">현금 / 카드 동일. 정원 한정 얼리버드 가격 적용중. 마감 시 정가로 전환됩니다.</p>
+      </div>
+
+      <div class="price-card reveal">
+        <div class="tier">Returning / 1기 재수강</div>
+        <div class="tier-desc">AI 실무특강 1기 수강자 전용</div>
+        <div class="price-row">
+          <span class="strike">₩150,000</span>
+        </div>
+        <div class="price-row">
+          <span class="now"><span class="currency">₩</span>90,000</span>
+        </div>
+        <span class="save">Early ₩90,000</span>
+        <p class="note">2기는 트렌드 반영 업그레이드 강의입니다. 1기에서 어려웠던 부분이 데스크탑 환경으로 한층 쉬워졌습니다.</p>
+      </div>
+    </div>
+
+    <div class="bank-block reveal">
+      <div>
+        <div class="label">Payment Info</div>
+        <div class="label-sub">신청 후 아래 계좌로 입금 시 등록 확정</div>
+      </div>
+      <div class="info">
+        <div class="row"><span class="k">Bank</span><span class="v">신한은행</span></div>
+        <div class="row"><span class="k">Acct</span><span class="v acct">110-190-436777</span></div>
+        <div class="row"><span class="k">Holder</span><span class="v">김진수</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section id="benefits">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 06 · BENEFITS</div>
+      <h2 class="section-title">수강 혜택 <span class="gold">8가지</span></h2>
+      <p class="section-sub">강의 시간 너머의 가치 — 자료 / 커뮤니티 / 자격증 / 글로벌 수료증까지 함께 가져갑니다.</p>
+    </div>
+
+    <div class="benefits-grid">
+      <div class="benefit-item reveal">
+        <span class="num">01</span>
+        <div>
+          <h4>AI툴 가이드 · 프롬프트 · 자료 웹 페이지</h4>
+          <p>수업에 사용한 모든 도구·프롬프트·자료를 정리한 전용 웹 페이지. 녹화본과 함께 제공.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">02</span>
+        <div>
+          <h4>녹화본 + 평생 다시 보기</h4>
+          <p>수업 전체 녹화본을 자료 페이지에 함께 제공. 막힐 때마다 다시 보면서 복습.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">03</span>
+        <div>
+          <h4>2주간 실행 Q&A 채팅방</h4>
+          <p>수업 종료 후 2주간 팀 채팅방 운영. 막힌 부분을 실행 중에 바로 풀어가는 리얼타임 코칭.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">04</span>
+        <div>
+          <h4>김진수 소장 타 강의 할인 · 커뮤니티 입장권</h4>
+          <p>다른 강의 수강 시 할인 혜택 + AICLab 커뮤니티 입장권으로 네트워킹.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">05</span>
+        <div>
+          <h4>1기·2기 → 3기 재수강 50% 할인</h4>
+          <p>1기·2기 수강생은 다음 기수(3기) 재수강 시 50% 할인. 트렌드 반영 업그레이드.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">06</span>
+        <div>
+          <h4>2회 참여 후 자격증 응시자격</h4>
+          <p>2회 참여 후 "인공지능(AI) 활용 전문가" 자격증 응시자격 취득. 신청 시 50% 할인.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">07</span>
+        <div>
+          <h4>영역별 고도화 스킬 자료 다수 제공</h4>
+          <p>커리큘럼 외 영역별로 더 깊게 파는 클로드 스킬 자료를 다수 제공.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal">
+        <span class="num">08</span>
+        <div>
+          <h4>Anthropic Courses 무료 수료증</h4>
+          <p>Anthropic 공식 코스 무료 수강 + 수료증 안내. 링크드인 게시로 글로벌 커리어 자산.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certificates -->
+<section id="cert">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="section-eyebrow">// SECTION 07 · CREDENTIALS</div>
+      <h2 class="section-title">자격증 + <span class="gold">글로벌 수료증</span></h2>
+      <p class="section-sub">국내 자격증과 Anthropic 공식 수료증, 두 종류의 인증을 함께 가져갈 수 있습니다.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-card new reveal">
+        <span class="stamp">CERT 01 · 국내</span>
+        <h3>인공지능(AI) 활용 전문가</h3>
+        <div class="row"><span class="k">조건</span><span class="v">AI 실무완성 클래스 2회 참여</span></div>
+        <div class="row"><span class="k">발급</span><span class="v">한국지식콘텐츠협회</span></div>
+        <div class="row"><span class="k">번호</span><span class="v">제 2025 - 003179 호</span></div>
+        <div class="row"><span class="k">혜택</span><span class="v">자격증 신청 시 50% 할인</span></div>
+      </div>
+
+      <div class="compare-card reveal">
+        <span class="stamp" style="background: var(--text); color: #000;">CERT 02 · 글로벌</span>
+        <h3>Anthropic Courses 수료증</h3>
+        <div class="row"><span class="k">발급</span><span class="v">Anthropic (Claude 제작사)</span></div>
+        <div class="row"><span class="k">수강</span><span class="v">공식 코스 무료 안내</span></div>
+        <div class="row"><span class="k">형태</span><span class="v">디지털 수료증</span></div>
+        <div class="row"><span class="k">활용</span><span class="v">링크드인 게시 가이드 제공</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Apply -->
+<section class="apply-section" id="apply">
+  <div class="wrap">
+    <div class="apply-card reveal">
+      <span class="label-eyebrow">Ready to enroll</span>
+      <h2>목적을 가지고 오세요.<br /><span class="gold">도구는 우리가 준비해 놓겠습니다.</span></h2>
+      <p class="lede">온라인 정원이 있는 워크숍입니다. 얼리버드 가격은 정원 마감 시 정가로 전환됩니다.</p>
+      <div class="cta-row">
+        <a class="btn-pill" href="https://forms.gle/Gax1e29oDDidX9te8" target="_blank" rel="noopener">얼리버드 신청하기 →</a>
+        <a class="btn-ghost" href="tel:01089219536">전화 010-8921-9536</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-mark">AI 실무완성<br /><span class="gold">Class · 2nd</span></div>
+        <p>"도구를 가르치기보다 목적을 끝내는" 워크숍. AICLab × KAEA가 함께 운영하는 AI 실무 시리즈입니다.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Company Info</h5>
+        <div class="row"><span class="k">Brand</span><span class="v">KAEA &amp; AICLab</span></div>
+        <div class="row"><span class="k">대표</span><span class="v">김진수</span></div>
+        <div class="row"><span class="k">주소</span><span class="v">서울특별시 서초구 서초중앙로2길 35 (서초동)</span></div>
+      </div>
+      <div class="foot-col">
+        <h5>Connect</h5>
+        <div class="row"><span class="k">Tel</span><span class="v"><a href="tel:01089219536">010-8921-9536</a></span></div>
+        <div class="row"><span class="k">Email</span><span class="v"><a href="mailto:info@aiclab2020.com">info@aiclab2020.com</a></span></div>
+        <div class="row"><span class="k">Web</span><span class="v"><a href="https://kimjinsoo.vercel.app/" target="_blank" rel="noopener">kimjinsoo.vercel.app ↗</a></span></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>AICLab · KAEA — AI Practical Class</span>
+      <span>© 2026. Curator: Jin-Soo Kim (May)</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 4 * 60) + 'ms';
+    io.observe(el);
+  });
+  document.querySelectorAll('a[href^="#"]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        const t = document.querySelector(id);
+        if (t) { e.preventDefault();
+          const y = t.getBoundingClientRect().top + window.scrollY - 70;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
